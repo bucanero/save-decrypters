@@ -78,6 +78,7 @@ Tools to decrypt specific PS4 save-games:
 | Dead Island 2 (PS4) | [di2-unpacker](./di2-unpacker) |
 | Dead or Alive 5 (PS4) | [doa5-decrypter](./doa5-decrypter) |
 | Dead or Alive 6 (PS4) | [doa6-decrypter](./doa6-decrypter) |
+| Demon Gaze EXTRA (PS4) | [demongaze-decrypter](./demongaze-decrypter) |
 | Diablo III (PS4) | [diablo3-decrypter](./diablo3-decrypter) |
 | Dragon Ball Z Xenoverse 2 (PS4) | [dbz-xenoverse2-decrypter](./dbz-xenoverse2-decrypter) |
 | Dying Light 2 (PS4) | [dl2-unpacker](./dl2-unpacker) |
